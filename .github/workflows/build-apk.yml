@@ -21,8 +21,7 @@ jobs:
 
       - name: Build APK
         run: |
-          unzip SIAM_Internet_Manager_GitHub_Source.zip -d android-project
-          cd android-project
+          unzip SIAM_Internet_Manager_GitHub_Source-2.zip -d android-project
           gradle assembleDebug
 
       - uses: actions/upload-artifact@v4
